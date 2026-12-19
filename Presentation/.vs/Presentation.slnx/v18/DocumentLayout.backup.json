@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gorod\\Downloads\\Presentation_Gurin\\Presentation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A9B2791-C329-4F82-9C85-520D3317C78D}|Presentation.csproj|c:\\users\\gorod\\downloads\\presentation_gurin\\presentation\\views\\catalog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A9B2791-C329-4F82-9C85-520D3317C78D}|Presentation.csproj|solutionrelative:views\\catalog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A9B2791-C329-4F82-9C85-520D3317C78D}|Presentation.csproj|c:\\users\\gorod\\downloads\\presentation_gurin\\presentation\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A9B2791-C329-4F82-9C85-520D3317C78D}|Presentation.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A9B2791-C329-4F82-9C85-520D3317C78D}|Presentation.csproj|c:\\users\\gorod\\downloads\\presentation_gurin\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A9B2791-C329-4F82-9C85-520D3317C78D}|Presentation.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A9B2791-C329-4F82-9C85-520D3317C78D}|Presentation.csproj|c:\\users\\gorod\\downloads\\presentation_gurin\\presentation\\controllers\\\u0441atalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A9B2791-C329-4F82-9C85-520D3317C78D}|Presentation.csproj|solutionrelative:controllers\\\u0441atalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A9B2791-C329-4F82-9C85-520D3317C78D}|Presentation.csproj|c:\\users\\gorod\\downloads\\presentation_gurin\\presentation\\models\\catalogpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A9B2791-C329-4F82-9C85-520D3317C78D}|Presentation.csproj|solutionrelative:models\\catalogpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gorod\\Downloads\\Presentation_Gurin\\Presentation\\Views\\Catalog\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Catalog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gorod\\Downloads\\Presentation_Gurin\\Presentation\\Views\\Catalog\\Index.cshtml",
+              "RelativeToolTip": "Views\\Catalog\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T13:01:49.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\gorod\\Downloads\\Presentation_Gurin\\Presentation\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\gorod\\Downloads\\Presentation_Gurin\\Presentation\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T13:01:31.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gorod\\Downloads\\Presentation_Gurin\\Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\gorod\\Downloads\\Presentation_Gurin\\Presentation\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T12:58:05.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CatalogPage.cs",
+              "DocumentMoniker": "C:\\Users\\gorod\\Downloads\\Presentation_Gurin\\Presentation\\Models\\CatalogPage.cs",
+              "RelativeDocumentMoniker": "Models\\CatalogPage.cs",
+              "ToolTip": "C:\\Users\\gorod\\Downloads\\Presentation_Gurin\\Presentation\\Models\\CatalogPage.cs",
+              "RelativeToolTip": "Models\\CatalogPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T12:45:00.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "\u0421atalogController.cs",
+              "DocumentMoniker": "C:\\Users\\gorod\\Downloads\\Presentation_Gurin\\Presentation\\Controllers\\\u0421atalogController.cs",
+              "RelativeDocumentMoniker": "Controllers\\\u0421atalogController.cs",
+              "ToolTip": "C:\\Users\\gorod\\Downloads\\Presentation_Gurin\\Presentation\\Controllers\\\u0421atalogController.cs",
+              "RelativeToolTip": "Controllers\\\u0421atalogController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T12:44:34.86Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
